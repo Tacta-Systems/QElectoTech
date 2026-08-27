@@ -1,0 +1,55 @@
+<definition type="element" link_type="terminal" hotspot_x="14" hotspot_y="14" width="30" height="30" version="0.100.0">
+    <uuid uuid="{0e41b353-14f0-4f43-bc16-4b55816b2ef4}"/>
+    <names>
+        <name lang="ar">طرف توصيل</name>
+        <name lang="ca">Born de continuïtat</name>
+        <name lang="cs">Spojovací svorka</name>
+        <name lang="de">4-Weg-Klemme mit Steg</name>
+        <name lang="en">4 Way Terminal Block with Jumpers</name>
+        <name lang="es">Terminal de unión</name>
+        <name lang="fr">Borne continuité</name>
+        <name lang="hu">Sorkapocs</name>
+        <name lang="it">Terminale di unione</name>
+        <name lang="nl">klem doorgang</name>
+        <name lang="pl">Zacisk</name>
+        <name lang="pt">Terminal de combinação</name>
+        <name lang="ru">Клеммное соединение</name>
+    </names>
+    <kindInformations>
+        <kindInformation name="type">generic</kindInformation>
+        <kindInformation name="function">generic</kindInformation>
+    </kindInformations>
+    <elementInformations/>
+    <informations>Author: The QElectroTech team&#xd;
+License: see http://qelectrotech.org/wiki/doc/elements_license</informations>
+    <description>
+        <line end1="none" end2="none" y1="10" antialias="false" y2="3" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="-5" length1="1.5" x2="-5" length2="1.5"/>
+        <line end1="none" end2="none" y1="0" antialias="false" y2="0" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="-2" length1="1.5" x2="2" length2="1.5"/>
+        <line end1="none" end2="none" y1="-10" antialias="false" y2="-3" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="-5" length1="1.5" x2="-5" length2="1.5"/>
+        <circle x="-7.5" y="-2.5" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" diameter="5"/>
+        <line end1="none" end2="none" y1="10" antialias="false" y2="3" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="5" length1="1.5" x2="5" length2="1.5"/>
+        <line end1="none" end2="none" y1="-10" antialias="false" y2="-3" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="5" length1="1.5" x2="5" length2="1.5"/>
+        <circle x="2.5" y="-2.5" antialias="true" style="line-style:normal;line-weight:normal;filling:none;color:black" diameter="5"/>
+        <dynamic_text frame="false" Halignment="AlignLeft" x="-15" y="-2" z="13" rotation="0" font="Liberation Sans,5,-1,0,50,0,0,0,0,0,Regular" text_width="-1" uuid="{46ebdbda-5c8a-40a4-a5a2-a60d725aa42e}" keep_visual_rotation="false" text_from="UserText" Valignment="AlignTop">
+            <text>_</text>
+        </dynamic_text>
+        <dynamic_text frame="false" Halignment="AlignLeft" x="-15" y="-20" z="14" rotation="0" font="Liberation Sans,5,-1,0,50,0,0,0,0,0,Regular" text_width="-1" uuid="{4c5260de-2f42-419c-ac44-55c802fcfe4f}" keep_visual_rotation="false" text_from="UserText" Valignment="AlignTop">
+            <text>_</text>
+        </dynamic_text>
+        <dynamic_text frame="false" Halignment="AlignLeft" x="-4" y="-20" z="15" rotation="0" font="Liberation Sans,5,-1,0,50,0,0,0,0,0,Regular" text_width="-1" uuid="{604492ee-4977-43ac-9212-907a06620378}" keep_visual_rotation="false" text_from="UserText" Valignment="AlignTop">
+            <text>_</text>
+        </dynamic_text>
+        <dynamic_text frame="false" Halignment="AlignLeft" x="-5" y="-2" z="16" rotation="0" font="Liberation Sans,5,-1,0,50,0,0,0,0,0,Regular" text_width="-1" uuid="{ee490984-8fca-4263-95e1-e11e7216f913}" keep_visual_rotation="false" text_from="UserText" Valignment="AlignTop">
+            <text>_</text>
+        </dynamic_text>
+        <dynamic_text frame="false" Halignment="AlignLeft" x="4" y="1" z="17" rotation="0" font="Liberation Sans,9,-1,0,50,0,0,0,0,0,Regular" text_width="-1" uuid="{cd93fa17-0f21-4a5c-8924-fdf0c6a4f0c3}" keep_visual_rotation="false" text_from="UserText" Valignment="AlignTop">
+            <text>_</text>
+        </dynamic_text>
+        <terminal type="Generic" x="-9" y="0" name="" uuid="{4fcef9e8-5987-4678-9b83-5e6154b0db60}" orientation="w"/>
+        <terminal type="Generic" x="9" y="0" name="" uuid="{35f64009-1b5e-451a-b044-c4534a831320}" orientation="e"/>
+        <terminal type="Generic" x="-5" y="-10" name="" uuid="{b2dbb502-0a16-4d6f-ba57-ce4fe53a3187}" orientation="n"/>
+        <terminal type="Generic" x="5" y="-10" name="" uuid="{adf2ee72-624c-4310-8950-d64b4d71f89b}" orientation="n"/>
+        <terminal type="Generic" x="5" y="10" name="" uuid="{7e4b0b14-478c-4d90-823c-77a0cb2c335d}" orientation="s"/>
+        <terminal type="Generic" x="-5" y="10" name="" uuid="{908b0392-4ff9-40e8-9e33-4fa810ebb9fa}" orientation="s"/>
+    </description>
+</definition>

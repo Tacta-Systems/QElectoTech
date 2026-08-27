@@ -1,0 +1,33 @@
+<definition type="element" link_type="simple" hotspot_x="10" hotspot_y="24" width="20" height="90" version="0.100.0">
+    <uuid uuid="{d4263c3b-0a9f-4da4-9513-54169f3a9cc7}"/>
+    <names>
+        <name lang="ar">مصدر ثلاثي القطبيّة + PEN</name>
+        <name lang="ca">Font tripolar + N + PE</name>
+        <name lang="de">Drehstrom + PEN</name>
+        <name lang="en">Three-Phase Source + PEN</name>
+    </names>
+    <elementInformations/>
+    <informations>Author: The QElectroTech team&#xd;
+License: see http://qelectrotech.org/wiki/doc/elements_license</informations>
+    <description>
+        <dynamic_text frame="false" Halignment="AlignLeft" x="-7" y="-70" z="1" rotation="0" font="Liberation Sans,9,-1,5,50,0,0,0,0,0,Regular" text_width="-1" uuid="{1955f25e-b33b-4106-8b36-46862006122c}" keep_visual_rotation="true" text_from="ElementInfo" Valignment="AlignTop">
+            <text></text>
+            <info_name>label</info_name>
+        </dynamic_text>
+        <text x="-19" y="23" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular" rotation="0" color="#000000" text="L3"/>
+        <text x="-19" y="63" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular" rotation="0" color="#000000" text="PE"/>
+        <line end1="none" end2="none" y1="20.45" antialias="false" y2="20.45" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="4" length1="1.5" x2="-6" length2="1.5"/>
+        <text x="-19" y="43" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular" rotation="0" color="#000000" text="N"/>
+        <line end1="none" end2="none" y1="60.45" antialias="false" y2="60.45" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="4" length1="1.5" x2="-6" length2="1.5"/>
+        <text x="-19" y="3" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular" rotation="0" color="#000000" text="L2"/>
+        <text x="-19" y="-17" font="Liberation Sans,5,-1,5,50,0,0,0,0,0,Regular" rotation="0" color="#000000" text="L1"/>
+        <line end1="none" end2="none" y1="-19.55" antialias="false" y2="-19.55" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="4" length1="1.5" x2="-6" length2="1.5"/>
+        <line end1="none" end2="none" y1="0.45" antialias="false" y2="0.45" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="4" length1="1.5" x2="-6" length2="1.5"/>
+        <line end1="none" end2="none" y1="40.45" antialias="false" y2="40.45" style="line-style:normal;line-weight:normal;filling:none;color:black" x1="4" length1="1.5" x2="-6" length2="1.5"/>
+        <terminal type="Generic" x="4" y="60.45" name="PE" uuid="{8512acc7-2986-4e56-a5fa-1511f5ce77d2}" orientation="e"/>
+        <terminal type="Generic" x="4" y="-19.55" name="L1" uuid="{fefd1338-0ddf-4793-a2eb-3d8f66cfbe5b}" orientation="e"/>
+        <terminal type="Generic" x="4" y="0.45" name="L2" uuid="{56769562-6014-40c8-b5de-152aca0797d3}" orientation="e"/>
+        <terminal type="Generic" x="4" y="40.45" name="N" uuid="{9a3c1ea1-e75f-4b30-9a9c-5de353ad0625}" orientation="e"/>
+        <terminal type="Generic" x="4" y="20.45" name="N" uuid="{59aa46dd-d55c-4358-9a44-4b3536d7380c}" orientation="e"/>
+    </description>
+</definition>

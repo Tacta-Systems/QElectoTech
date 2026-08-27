@@ -1,0 +1,35 @@
+<definition type="element" link_type="simple" hotspot_x="4" hotspot_y="8" width="30" height="10" version="0.100.0">
+    <uuid uuid="{8359c9b3-557f-46f1-b310-83fa41402bd7}"/>
+    <names>
+        <name lang="de">Phoenix Contact Steg 2-6</name>
+        <name lang="en">Phoenix Contact Jumper 2-6</name>
+    </names>
+    <elementInformations/>
+    <informations>Created using dxf2elmt!</informations>
+    <description>
+        <line end1="none" end2="none" y1="0" antialias="false" y2="-2" style="line-style:normal;line-weight:thin;filling:none;color:black" x1="1.4" length1="3" x2="1.4" length2="3"/>
+        <line end1="none" end2="none" y1="0" antialias="false" y2="0" style="line-style:normal;line-weight:thin;filling:none;color:black" x1="21.4" length1="3" x2="0" length2="3"/>
+        <line end1="none" end2="none" y1="0" antialias="false" y2="-6" style="line-style:normal;line-weight:thin;filling:none;color:black" x1="21.4" length1="3" x2="21.4" length2="3"/>
+        <line end1="none" end2="none" y1="-6" antialias="false" y2="-6" style="line-style:normal;line-weight:thin;filling:none;color:black" x1="0" length1="3" x2="21.4" length2="3"/>
+        <line end1="none" end2="none" y1="-6" antialias="false" y2="0" style="line-style:normal;line-weight:thin;filling:none;color:black" x1="0" length1="3" x2="0" length2="3"/>
+        <line end1="none" end2="none" y1="0" antialias="false" y2="-6" style="line-style:normal;line-weight:thin;filling:none;color:black" x1="12.4" length1="3" x2="12.4" length2="3"/>
+        <line end1="none" end2="none" y1="-6" antialias="false" y2="0" style="line-style:normal;line-weight:thin;filling:none;color:black" x1="9" length1="3" x2="9" length2="3"/>
+        <line end1="none" end2="none" y1="-1.4" antialias="false" y2="-4.6" style="line-style:normal;line-weight:thin;filling:none;color:black" x1="7.18" length1="3" x2="7.18" length2="3"/>
+        <line end1="none" end2="none" y1="-4.6" antialias="false" y2="-4.6" style="line-style:normal;line-weight:thin;filling:none;color:black" x1="1.82" length1="3" x2="7.18" length2="3"/>
+        <line end1="none" end2="none" y1="-4.6" antialias="false" y2="-1.4" style="line-style:normal;line-weight:thin;filling:none;color:black" x1="1.82" length1="3" x2="1.82" length2="3"/>
+        <line end1="none" end2="none" y1="-1.4" antialias="false" y2="-1.4" style="line-style:normal;line-weight:thin;filling:none;color:black" x1="1.82" length1="3" x2="7.18" length2="3"/>
+        <line end1="none" end2="none" y1="-4.6" antialias="false" y2="-1.4" style="line-style:normal;line-weight:thin;filling:none;color:black" x1="14.22" length1="3" x2="14.22" length2="3"/>
+        <line end1="none" end2="none" y1="-1.4" antialias="false" y2="-1.4" style="line-style:normal;line-weight:thin;filling:none;color:black" x1="14.22" length1="3" x2="19.58" length2="3"/>
+        <line end1="none" end2="none" y1="-1.4" antialias="false" y2="-4.6" style="line-style:normal;line-weight:thin;filling:none;color:black" x1="19.58" length1="3" x2="19.58" length2="3"/>
+        <line end1="none" end2="none" y1="-4.6" antialias="false" y2="-4.6" style="line-style:normal;line-weight:thin;filling:none;color:black" x1="14.22" length1="3" x2="19.58" length2="3"/>
+        <line end1="none" end2="none" y1="-1.4" antialias="false" y2="-4.6" style="line-style:normal;line-weight:thin;filling:none;color:black" x1="2.75" length1="3" x2="2.75" length2="3"/>
+        <line end1="none" end2="none" y1="-1.4" antialias="false" y2="-4.6" style="line-style:normal;line-weight:thin;filling:none;color:black" x1="18.65" length1="3" x2="18.65" length2="3"/>
+        <line end1="none" end2="none" y1="-1.4" antialias="false" y2="-4.6" style="line-style:normal;line-weight:thin;filling:none;color:black" x1="15.15" length1="3" x2="15.15" length2="3"/>
+        <line end1="none" end2="none" y1="-1.4" antialias="false" y2="-4.6" style="line-style:normal;line-weight:thin;filling:none;color:black" x1="6.25" length1="3" x2="6.25" length2="3"/>
+        <line end1="none" end2="none" y1="-4" antialias="false" y2="-6" style="line-style:normal;line-weight:thin;filling:none;color:black" x1="1.4" length1="3" x2="1.4" length2="3"/>
+        <line end1="none" end2="none" y1="-6" antialias="false" y2="-4" style="line-style:normal;line-weight:thin;filling:none;color:black" x1="20" length1="3" x2="20" length2="3"/>
+        <line end1="none" end2="none" y1="-4" antialias="false" y2="-4" style="line-style:normal;line-weight:thin;filling:none;color:black" x1="20" length1="3" x2="1.4" length2="3"/>
+        <line end1="none" end2="none" y1="-2" antialias="false" y2="-2" style="line-style:normal;line-weight:thin;filling:none;color:black" x1="1.4" length1="3" x2="20" length2="3"/>
+        <line end1="none" end2="none" y1="-2" antialias="false" y2="0" style="line-style:normal;line-weight:thin;filling:none;color:black" x1="20" length1="3" x2="20" length2="3"/>
+    </description>
+</definition>
